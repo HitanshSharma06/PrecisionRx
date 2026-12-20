@@ -2,3 +2,4 @@ __pycache__/
 rx_data/faers_cache.json
 rx_data/feedback_log.csv
 *.pyc
+.streamlit/secrets.toml
